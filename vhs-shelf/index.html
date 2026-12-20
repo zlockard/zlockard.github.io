@@ -1,0 +1,3758 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="noindex, nofollow">
+<title>VHS Shelf | Zac&#39;s Summer Movie Night</title>
+<meta name="keywords" content="">
+<meta name="description" content="Every movie we&#39;ve shown in the backyard.">
+<meta name="author" content="">
+<link rel="canonical" href="http://localhost:1313/vhs-shelf/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.css?v=37" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/vhs-shelf/">
+<noscript>
+    <style>
+        .header-controls #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-track {
+                background: 0 0;
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-thumb {
+                border-color: var(--theme);
+            }
+        }
+
+    </style>
+</noscript>
+</head>
+
+<body class="" id="top">
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.body.classList.add('dark');
+    } else if (localStorage.getItem("pref-theme") === "light") {
+        document.body.classList.remove('dark')
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.body.classList.add('dark');
+    }
+
+</script>
+<header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="http://localhost:1313/" accesskey="h" title=" (Alt + H)">
+                    <div class="logo-image-container">
+                        <img src="http://localhost:1313/banners/moviebanner8.png" alt="Logo Image" class="logo-image">
+                        <div class="logo-image-text"></div>
+                    </div>
+            </a>
+        </div>
+        <div class="header-controls">
+            <div class="logo-switches">
+                <button type="button" id="theme-toggle" accesskey="t" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode (Alt + T)">
+                    <span class="theme-switch-track" aria-hidden="true">
+                        <span class="theme-switch-knob">
+                            <svg id="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                <circle cx="12" cy="12" r="4"/>
+                                <path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>
+                            </svg>
+                            <svg id="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                            </svg>
+                        </span>
+                    </span>
+                </button>
+            </div>
+            <ul id="menu">
+            <li>
+                <a href="http://localhost:1313/vhs-shelf/" title="VHS Shelf" class="vhs-menu-link" aria-current="page">
+                    <svg aria-hidden="true" focusable="false" width="28" height="18" viewBox="0 0 28 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+                        <rect x="1" y="1" width="26" height="16" rx="2"/>
+                        <rect x="5" y="4.5" width="18" height="6" rx="2"/>
+                        <circle cx="9" cy="7.5" r="1.5"/>
+                        <circle cx="19" cy="7.5" r="1.5"/>
+                        <path d="M6 17l2-3.5h12l2 3.5"/>
+                    </svg>
+                    <span>VHS Shelf</span>
+                </a>
+            </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+<main class="main">
+
+<section class="vhs-shelf" aria-labelledby="vhs-title">
+  <header class="vhs-header">
+    <div>
+      <h1 id="vhs-title">VHS Shelf</h1>
+      <p>Every movie we&#39;ve shown in the backyard.</p>
+    </div>
+    <button class="vhs-button" id="vhs-mystery" type="button" hidden>Mystery Tape</button>
+  </header>
+  
+  <div class="vhs-filters" hidden>
+    <label>Search <input id="vhs-search" type="search" placeholder="Title or director"></label>
+    <label>Season
+      <select id="vhs-season">
+        <option value="">All seasons</option>
+        <option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option>
+      </select>
+    </label>
+    <label>Release decade
+      <select id="vhs-decade">
+        <option value="">All decades</option>
+        <option>2020s</option><option>2010s</option><option>2000s</option><option>1990s</option><option>1980s</option><option>1970s</option><option>1960s</option>
+      </select>
+    </label>
+  </div>
+  <p class="vhs-count" role="status" id="vhs-count">69 movies</p>
+  <ul class="vhs-grid">
+    
+    <li class="vhs-tape" data-search="Rawhead Rex George Pavlou" data-seasons="2026" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/rawhead-rex-1989.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Rawhead Rex</strong>
+          <span class="vhs-meta">1989 &middot; 86 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/rawhead-rex-1989.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Rawhead Rex</h2>
+              <p>Directed by George Pavlou</p>
+              <p>Rating: R</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+Soon the countryside is under attack by a giant demon that looks like someone described a Clive Barker creature to a costume shop over the phone.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/06YwV1KRQWk?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-10-17/">Screened October 17, 2026</a> with <i>Demon Wind</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Demon Wind Charles Philip Moore" data-seasons="2026" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/demon-wind-1990.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Demon Wind</strong>
+          <span class="vhs-meta">1990 &middot; 96 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/demon-wind-1990.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Demon Wind</h2>
+              <p>Directed by Charles Philip Moore</p>
+              <p>Rating: R</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+After inheriting decades of unresolved family trauma, Cory does the sensible thing: he invites all of his friends to investigate a cursed farmhouse where everyone previously died horribly.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/HRB9M4ufj7k?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-10-17/">Screened October 17, 2026</a> with <i>Rawhead Rex</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Street Trash J. Michael Muro" data-seasons="2026" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/street-trash-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Street Trash</strong>
+          <span class="vhs-meta">1987 &middot; 91 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/street-trash-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Street Trash</h2>
+              <p>Directed by J. Michael Muro</p>
+              <p>Rating: NR</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+A Brooklyn liquor store discovers a forgotten bottle of bargain booze and asks the timeless question: "How expired is too expired?"
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/x-EzoC010VY?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-10-3/">Screened October 3, 2026</a> with <i>Sgt. Kabukiman N.Y.P.D.</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Sgt. Kabukiman N.Y.P.D. Michael Herz, Lloyd Kaufman" data-seasons="2026" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/sgt-kabukiman-n-y-p-d-1990.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Sgt. Kabukiman N.Y.P.D.</strong>
+          <span class="vhs-meta">1990 &middot; 105 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/sgt-kabukiman-n-y-p-d-1990.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Sgt. Kabukiman N.Y.P.D.</h2>
+              <p>Directed by Michael Herz, Lloyd Kaufman</p>
+              <p>Rating: PG-13</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+Sgt. Kabukiman N.Y.P.D. is basically what happens when someone asks, "What if Batman was made by people who had only heard Batman described over the phone?" A bumbling New York cop attends a kabuki performance and receives the ultimate workplace promotion: mystical superpowers, a flowing costume, and absolutely no training whatsoever.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/ckkPwLYuQo8?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-10-3/">Screened October 3, 2026</a> with <i>Street Trash</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Troll 2 Claudio Fragasso" data-seasons="2026" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/troll-2.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Troll 2</strong>
+          <span class="vhs-meta">1990 &middot; 95 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/troll-2.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Troll 2</h2>
+              <p>Directed by Claudio Fragasso</p>
+              <p>Rating: PG-13</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+Guided by his ghost grandfather, ignored by every adult in sight, and armed with nothing but questionable bladder control, one young boy must save his family from the worst farm-to-table experience imaginable.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/CkNB0w1fYKk?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-9-19/">Screened September 19, 2026</a> with <i>Bad Biology</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Bad Biology Frank Henenlotter" data-seasons="2026" data-decade="2000s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/bad-biology.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Bad Biology</strong>
+          <span class="vhs-meta">2008 &middot; 84 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/bad-biology.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Bad Biology</h2>
+              <p>Directed by Frank Henenlotter</p>
+              <p>Rating: NR</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+She's searching for the perfect partner.<br/></br>
+He's battling a deeply personal medical condition that absolutely no doctor prepared for.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/8cn0T-26iNM?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-9-19/">Screened September 19, 2026</a> with <i>Troll 2</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Faster, Pussycat! Kill! Kill! Russ Meyer" data-seasons="2026" data-decade="1960s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/faster-pussycat-kill-kill-1965.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Faster, Pussycat! Kill! Kill!</strong>
+          <span class="vhs-meta">1965 &middot; 83 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/faster-pussycat-kill-kill-1965.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Faster, Pussycat! Kill! Kill!</h2>
+              <p>Directed by Russ Meyer</p>
+              <p>Rating: NR</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+Three thrill-seeking go-go dancers and strippers kidnap a young girl and attempt to swindle an old rancher and his two sons out of their small fortune, but their scheme does not play out as they had intended that it would.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/cNABS8_aNlE?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-9-5/">Screened September 5, 2026</a> with <i>From Beyond</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="From Beyond Stuart Gordon" data-seasons="2026" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/from-beyond-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>From Beyond</strong>
+          <span class="vhs-meta">1986 &middot; 85 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/from-beyond-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>From Beyond</h2>
+              <p>Directed by Stuart Gordon</p>
+              <p>Rating: R</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+A group of scientists have developed the Resonator, a machine which allows whoever is within range to see beyond normal perceptible reality. But when the experiment succeeds, they are immediately attacked by terrible life forms.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/d3D9O9vrDjw?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-9-5/">Screened September 5, 2026</a> with <i>Faster, Pussycat! Kill! Kill!</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="BMX Bandits Brian Trenchard-Smith" data-seasons="2026" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/bmx-bandits-1983.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>BMX Bandits</strong>
+          <span class="vhs-meta">1983 &middot; 88 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/bmx-bandits-1983.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>BMX Bandits</h2>
+              <p>Directed by Brian Trenchard-Smith</p>
+              <p>Rating: PG</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+Three teenagers find a stash of walkie-talkies and accidentally upgrade their summer break into a full-time career in outrunning armed bank robbers on bicycles. What should have been a quick cash flip turns into the most aggressive bike ride in Australian history, featuring masked crooks, wild chases, and Nicole Kidman before Hollywood discovered her.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/N0-N0VgJNk8?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-8-15/">Screened August 15, 2026</a> with <i>Thrashin</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Thrashin David Winters" data-seasons="2026" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/thrashin-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Thrashin</strong>
+          <span class="vhs-meta">1986 &middot; 93 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/thrashin-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Thrashin</h2>
+              <p>Directed by David Winters</p>
+              <p>Rating: PG-13</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+A small-town skater rolls into Los Angeles expecting sun, tricks, and maybe a little romance. Instead, he finds rival skate gangs, dramatic downhill races, and the discovery that 80s skateboarding apparently operates like West Side Story with more kneepads. Caught between the heroic Ramp Locals and the terrifyingly shirtless Daggers, Corey must fight for love, respect, and the right to aggressively ollie in peace.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/PiFW3CeFuxQ?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-8-15/">Screened August 15, 2026</a> with <i>BMX Bandits</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Yes Madam Corey Yuen" data-seasons="2026" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/yes-madam-1985.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Yes Madam</strong>
+          <span class="vhs-meta">1985 &middot; 93 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/yes-madam-1985.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Yes Madam</h2>
+              <p>Directed by Corey Yuen</p>
+              <p>Rating: TV-MA</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+Two small-time thieves accidentally steal the worst possible souvenir: a passport stuffed with secret microfilm that every criminal in Hong Kong desperately wants.
+<br/><br/>
+Unfortunately for the thieves, chasing it are Michelle Yeoh and Cynthia Rothrock — two police inspectors who treat walls, windows, and basic workplace safety as optional suggestions.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/wFZhFAZd-pE?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-7-25/">Screened July 25, 2026</a> with <i>Women on the Run</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Women on the Run David Lai, Corey Yuen" data-seasons="2026 2025" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/women-on-the-run-1993.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Women on the Run</strong>
+          <span class="vhs-meta">1993 &middot; 89 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/women-on-the-run-1993.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Women on the Run</h2>
+              <p>Directed by David Lai, Corey Yuen</p>
+              <p>Rating: Unrated</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+A young woman named Yin dreams of leaving her modest village life for a chance to try to make it big as a martial arts movie star. Leaving for the big city with her boyfriend, life takes a turn for poor Yin when she soon finds herself addicted to drugs and being pimped out by her boyfriend. With fists flying, bullets everywhere, and absolutely no patience left for betrayal, she's about to solve her problems the old-fashioned way: by kicking everyone through furniture.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/qQGqBybNP2M?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-7-25/">Screened July 25, 2026</a> with <i>Yes Madam</i></li>
+            
+            <li><a href="/posts/2025-7-26/">Screened July 26, 2025</a> with <i>Sworn to Justice</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Savage Beach Andy Sidaris" data-seasons="2026" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/savage-beach-1989.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Savage Beach</strong>
+          <span class="vhs-meta">1989 &middot; 92 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/savage-beach-1989.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Savage Beach</h2>
+              <p>Directed by Andy Sidaris</p>
+              <p>Rating: R</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+In this sequel to <i>Hard Ticket To Hawaii</i>, DEA agents fly cargo as part of their cover make an emergency landing on a remote island in the pacific, where several unscrupulous parties are looking for a WWII gold treasure.<br/><br/>
+Some beaches have sharks. This one has rocket launchers.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/LgXCkk5n0s8?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-7-11/">Screened July 11, 2026</a> with <i>Malibu Express</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Malibu Express Andy Sidaris" data-seasons="2026" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/malibu-express-1985.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Malibu Express</strong>
+          <span class="vhs-meta">1985 &middot; 101 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/malibu-express-1985.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Malibu Express</h2>
+              <p>Directed by Andy Sidaris</p>
+              <p>Rating: R</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+In a world of spies, blackmail, and absurdly attractive suspects, one man is about to prove that national security is safest in the hands of someone who absolutely should not be in charge.<br/><br/>
+The mission is classified. The mustache is not.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/4be4fc6ACtM?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-7-11/">Screened July 11, 2026</a> with <i>Savage Beach</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Invasion USA Joseph Zito" data-seasons="2026" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/invasion-usa-1985.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Invasion USA</strong>
+          <span class="vhs-meta">1985 &middot; 107 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/invasion-usa-1985.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Invasion USA</h2>
+              <p>Directed by Joseph Zito</p>
+              <p>Rating: R</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+When America is hit by a wave of terrifying attacks, one man steps out of the Florida swamp in double denim and decides international terrorism picked the wrong country.
+<br/><br/>
+This time, the terrorists aren’t the scary part, it’s what happens when they invade Chuck’s weekend.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/MEJMnLZKuVU?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-6-27/">Screened June 27, 2026</a> with <i>Terror Squad</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Terror Squad Peter Maris" data-seasons="2026" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/terror-squad-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Terror Squad</strong>
+          <span class="vhs-meta">1987 &middot; 92 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/terror-squad-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Terror Squad</h2>
+              <p>Directed by Peter Maris</p>
+              <p>Rating: TV-MA</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+International terrorists pick the most terrifying target imaginable: a random Indiana high school detention class.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/n7h7UAlIlNg?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2026-6-27/">Screened June 27, 2026</a> with <i>Invasion USA</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Re-Animator Stuart Gordon" data-seasons="2025" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/re-animator-1985.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Re-Animator</strong>
+          <span class="vhs-meta">1985 &middot; 84 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/re-animator-1985.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Re-Animator</h2>
+              <p>Directed by Stuart Gordon</p>
+              <p>Rating: Unrated</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+After an odd new medical student arrives on campus, a dedicated local and his girlfriend become involved in bizarre experiments centering around the re-animation of dead tissue.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/wLJ8Z3PDEGU?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-10-11/">Screened October 11, 2025</a> with <i>Zombie Nightmare</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Zombie Nightmare Jack Bravman, John Fasano" data-seasons="2025" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/zombie-nightmare-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Zombie Nightmare</strong>
+          <span class="vhs-meta">1987 &middot; 89 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/zombie-nightmare-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Zombie Nightmare</h2>
+              <p>Directed by Jack Bravman, John Fasano</p>
+              <p>Rating: R</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+A mother resorts to voodoo to get back at those who killed her son.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/PvrdXDELC30?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-10-11/">Screened October 11, 2025</a> with <i>Re-Animator</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Chopping Mall Jim Wynorski" data-seasons="2025" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/chopping-mall-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Chopping Mall</strong>
+          <span class="vhs-meta">1986 &middot; 77 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/chopping-mall-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Chopping Mall</h2>
+              <p>Directed by Jim Wynorski</p>
+              <p>Rating: R</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+A group of young shopping mall employees stay behind for a late night party in one of the stores. When the mall goes on lock-down before they can get out, the robot security system malfunctions, and goes on a killing spree.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/jSkYxW5Ii28?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-9-27/">Screened September 27, 2025</a> with <i>Devil Story</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Devil Story Bernard Launois" data-seasons="2025" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/devil-story-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Devil Story</strong>
+          <span class="vhs-meta">1986 &middot; 76 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/devil-story-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Devil Story</h2>
+              <p>Directed by Bernard Launois</p>
+              <p>Rating: Unrated</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+A deformed man living with his mother in the countryside roams the woods killing indiscriminately. A couple spend the night nearby, and the wife goes through a nightmarish experience involving a black horse, a mummy, and the deformed man.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/GouRsoLweZA?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-9-27/">Screened September 27, 2025</a> with <i>Chopping Mall</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Danger: Diabolik Mario Bava" data-seasons="2025" data-decade="1960s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/danger-diabolik-1968.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Danger: Diabolik</strong>
+          <span class="vhs-meta">1968 &middot; 105 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/danger-diabolik-1968.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Danger: Diabolik</h2>
+              <p>Directed by Mario Bava</p>
+              <p>Rating: PG-13</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+A master thief and his sensual lover pull off heist after heist, all while an envious coalition of cops and gangsters is gunning for them.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/-EacDLlkP0g?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-9-13/">Screened September 13, 2025</a> with <i>Hard Ticket to Hawaii</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Hard Ticket to Hawaii Andy Sidaris" data-seasons="2025" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/hard-ticket-to-hawaii-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Hard Ticket to Hawaii</strong>
+          <span class="vhs-meta">1987 &middot; 96 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/hard-ticket-to-hawaii-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Hard Ticket to Hawaii</h2>
+              <p>Directed by Andy Sidaris</p>
+              <p>Rating: R</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+In Hawaii, an undercover DEA agent and her civilian friend stumble upon a drug trafficking operation, and have to enlist the help of all their colleagues/friends to go after the vicious drug kingpin.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/UV7h4-2ZUqE?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-9-13/">Screened September 13, 2025</a> with <i>Danger: Diabolik</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Ski School Damian Lee" data-seasons="2025" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/ski-school-1991.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Ski School</strong>
+          <span class="vhs-meta">1991 &middot; 95 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/ski-school-1991.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Ski School</h2>
+              <p>Directed by Damian Lee</p>
+              <p>Rating: R</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+Rival groups in a skiing school do battle on and off the piste. One gang are rich and serious, the other group are party animals.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/Mjzqs6bStXQ?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-8-30/">Screened August 30, 2025</a> with <i>Rad</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Rad Hal Needham" data-seasons="2025" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/rad-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Rad</strong>
+          <span class="vhs-meta">1986 &middot; 93 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/rad-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Rad</h2>
+              <p>Directed by Hal Needham</p>
+              <p>Rating: PG</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+The story of one young man, Cru Jones, who has the intensity and desire to win a BMX race called Helltrack.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/oY4BfmTlsvQ?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-8-30/">Screened August 30, 2025</a> with <i>Ski School</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="For Your Height Only Eddit Nicart" data-seasons="2025 2024" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/for-your-height-only-1981.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>For Your Height Only</strong>
+          <span class="vhs-meta">1981 &middot; 88 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/for-your-height-only-1981.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>For Your Height Only</h2>
+              <p>Directed by Eddit Nicart</p>
+              <p>Rating: Unrated</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+The diminutive Agent 00 must rescue a kidnapped scientist and stop a mysterious warlord from taking over the world.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/iRajrmiarkg?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-8-16/">Screened August 16, 2025</a> with <i>Kiss the Girls and Make Them Die</i></li>
+            
+            <li><a href="/posts/2024-9-7/">Screened September 7, 2024</a> with <i>She</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Kiss the Girls and Make Them Die Henry Levin, Dino Mairui" data-seasons="2025 2024" data-decade="1960s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/kiss-the-girls-and-make-them-die-1966.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Kiss the Girls and Make Them Die</strong>
+          <span class="vhs-meta">1966 &middot; 106 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/kiss-the-girls-and-make-them-die-1966.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Kiss the Girls and Make Them Die</h2>
+              <p>Directed by Henry Levin, Dino Mairui</p>
+              <p>Rating: Unrated</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+In this spoof of spy films, CIA agent, Kelly, is in Rio De Janeiro spying on a wealthy industrialist, David Ardonian, who secretly plans to turn the world sterile and repopulate it with his harem.</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/PBORt0Cc42o?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-8-16/">Screened August 16, 2025</a> with <i>For Your Height Only</i></li>
+            
+            <li><a href="/posts/2024-8-10/">Screened August 10, 2024</a> with <i>Heroin Busters</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Sworn to Justice Paul Maslak" data-seasons="2025" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/sworn-to-justice-1996.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Sworn to Justice</strong>
+          <span class="vhs-meta">1996 &middot; 97 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/sworn-to-justice-1996.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Sworn to Justice</h2>
+              <p>Directed by Paul Maslak</p>
+              <p>Rating: R</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+After attackers kill her sister and nephew, a female psychologist becomes a defense witness by day and an avenger by night.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/GDWRQ6wZrQY?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-7-26/">Screened July 26, 2025</a> with <i>Women on the Run</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Brain Damage Frank Henenlotter" data-seasons="2025" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/brain-damage-1988.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Brain Damage</strong>
+          <span class="vhs-meta">1988 &middot; 84 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/brain-damage-1988.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Brain Damage</h2>
+              <p>Directed by Frank Henenlotter</p>
+              <p>Rating: R</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+One morning, a young man wakes to find that a small, disgusting creature has attached itself to the base of his brain stem. The creature gives him a euphoric state of happiness but demands human victims in return.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/53Vih-wt5OY?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-7-12/">Screened July 12, 2025</a> with <i>Bloody Muscle Body Builder In Hell</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Bloody Muscle Body Builder In Hell Shinichi Fukazawa" data-seasons="2025" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/bloody-muscle-body-builder-in-hell-1995.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Bloody Muscle Body Builder In Hell</strong>
+          <span class="vhs-meta">1995 &middot; 62 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/bloody-muscle-body-builder-in-hell-1995.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Bloody Muscle Body Builder In Hell</h2>
+              <p>Directed by Shinichi Fukazawa</p>
+              <p>Rating: Unrated</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+Trapped inside a haunted house, a body builder must save himself from a gruesome ghost hell-bent on revenge.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/U_RV4OdeiWM?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-7-12/">Screened July 12, 2025</a> with <i>Brain Damage</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="GETEVEN John De Hart, James Paradise" data-seasons="2025" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/geteven-1993.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>GETEVEN</strong>
+          <span class="vhs-meta">1993 &middot; 90 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/geteven-1993.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>GETEVEN</h2>
+              <p>Directed by John De Hart, James Paradise</p>
+              <p>Rating: Unrated</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+Two cops are fired after being setup by their corrupt boss, who gets appointed as judge, but secretly heads a satanic cult. After his wife is killed by the cult, one of the cops is determined to bring the cult down.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/pSkgJY2P2gw?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-6-28/">Screened June 28, 2025</a> with <i>The Instructor</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="The Instructor Bob Bendell" data-seasons="2025" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/the-instructor-1981.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>The Instructor</strong>
+          <span class="vhs-meta">1981 &middot; 94 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/the-instructor-1981.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>The Instructor</h2>
+              <p>Directed by Bob Bendell</p>
+              <p>Rating: R</p>
+            </div>
+          </div>
+          <div class="vhs-description">
+Bendell's self-defense school is considered pretty good, but not in the league of the one run by his rival. One thing leads to another, and the two men find themselves, and their students, squaring off in a winner-take-all.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/ibvT3K71n6k?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2025-6-28/">Screened June 28, 2025</a> with <i>GETEVEN</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Alien Private Eye Vik Rubenfeld" data-seasons="2024 2023 2022" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/alien-private-eye-1989.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Alien Private Eye</strong>
+          <span class="vhs-meta">1989 &middot; 95 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/alien-private-eye-1989.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Alien Private Eye</h2>
+              <p>Directed by Vik Rubenfeld</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+Aliens have long integrated themselves among the human population to the point that they are physically indistinguishable, except for their uniquely pointed ears; a physical trait they go to great lengths to hide or have surgically altered in order to fully blend into human society. Lemro, an alien, has found his calling on earth working as a private investigator.
+<br/><br/>
+One day a beautiful and mysterious woman visits his office and shares the story of a mysterious disc shaped artifact which has the potential to destroy the human race, begging for Lemro's help in preventing such devastation. Initially uncertain if he should take the case, Lemro quickly finds himself embroiled in an intergalactic drug smuggling ring hellbent on turning every human into a mindless junkie. Putting his investigative - and martial arts skills - to the ultimate test, Lemro begins a deadly fight to smash the drug smuggling operation while racing against time to unlock the secret of the mysterious disc before it is too late.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/gCvnM7Dvsy0?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2024-10-12/">Screened October 12, 2024</a> with <i>American Rickshaw</i></li>
+            
+            <li><a href="/posts/2023-8-19/">Screened August 19, 2023</a> with <i>Game of Survival</i></li>
+            
+            <li><a href="/posts/2022-7-23/">Screened July 23, 2022</a> with <i>Samurai Cop</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="American Rickshaw Sergio Martino" data-seasons="2024 2023 2022" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/american-rickshaw-1989.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>American Rickshaw</strong>
+          <span class="vhs-meta">1989 &middot; 93 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/american-rickshaw-1989.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>American Rickshaw</h2>
+              <p>Directed by Sergio Martino</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+In a movie with way, way too much plot, a Miami manual rickshaw driver finds himself entangled in the murder of a man he just met. He becomes part of a good vs evil battle between an ancient Chinese witch and a televangelist.
+<br/><br/>
+Directed by Sergio Martino, director of such classics as 'Hands of Steel'
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/HY0guCiwzBw?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2024-10-12/">Screened October 12, 2024</a> with <i>Alien Private Eye</i></li>
+            
+            <li><a href="/posts/2023-9-2/">Screened September 2, 2023</a> with <i>New York Ninja</i></li>
+            
+            <li><a href="/posts/2022-6-11/">Screened June 11, 2022</a> with <i>Hands of Steel</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Hollow Gate Ray Di Zazzo" data-seasons="2024" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/hollow-gate-1988.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Hollow Gate</strong>
+          <span class="vhs-meta">1988 &middot; 76 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/hollow-gate-1988.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Hollow Gate</h2>
+              <p>Directed by Ray Di Zazzo</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+At a Halloween party, a young boy is almost killed by his drunken, alcoholic father. Ten years afterward, the boy goes on a murder spree.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/ShmiAohdEFo?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2024-9-21/">Screened September 21, 2024</a> with <i>Don&#39;t Panic</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Don&#39;t Panic Rubén Galindo Jr." data-seasons="2024" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/don-t-panic-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Don&#39;t Panic</strong>
+          <span class="vhs-meta">1987 &middot; 90 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/don-t-panic-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Don&#39;t Panic</h2>
+              <p>Directed by Rubén Galindo Jr.</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+On his seventeenth birthday, Michael wears little kid dinosaur pajamas and unwittingly unlocks the evil forces of a Ouija board.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/MeE1slSpJ_Q?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2024-9-21/">Screened September 21, 2024</a> with <i>Hollow Gate</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="She Avi Nesher" data-seasons="2024" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/she-1984.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>She</strong>
+          <span class="vhs-meta">1984 &middot; 106 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/she-1984.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>She</h2>
+              <p>Directed by Avi Nesher</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+In a post-apocalyptic America, She, a fierce warrior who leads a women's cult, teams up with two brothers searching for their kidnapped sister. They come across weird cults before standing against the odds to defeat the evil Norks.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/koubGuN6A38?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2024-9-7/">Screened September 7, 2024</a> with <i>For Your Height Only</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="China O&#39;Brien Robert Clouse" data-seasons="2024" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/china-o-brien-1990.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>China O&#39;Brien</strong>
+          <span class="vhs-meta">1990 &middot; 86 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/china-o-brien-1990.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>China O&#39;Brien</h2>
+              <p>Directed by Robert Clouse</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+A police woman, expert and instructor in martial arts, leaves the city to stay with her dad, sheriff in a town with peace and quiet - or so she thinks. She gets plenty opportunities to show her martial arts skills.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/lmtcLf-06PE?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2024-8-24/">Screened August 24, 2024</a> with <i>China O&#39;Brien 2</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="China O&#39;Brien 2 Robert Clouse" data-seasons="2024" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/china-o-brien-2-1990.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>China O&#39;Brien 2</strong>
+          <span class="vhs-meta">1990 &middot; 92 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/china-o-brien-2-1990.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>China O&#39;Brien 2</h2>
+              <p>Directed by Robert Clouse</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+This time China O'Brien has trouble with a dealer who puts a prize on her head because she had spoiled an important drug deal of his. But all the world's criminals will not be enough to catch up with China, one of the masters of the martial arts.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/F0LvshuhuE0?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2024-8-24/">Screened August 24, 2024</a> with <i>China O&#39;Brien</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Heroin Busters Enzo G. Castellari" data-seasons="2024" data-decade="1970s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/heroin-busters-1977.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Heroin Busters</strong>
+          <span class="vhs-meta">1977 &middot; 94 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/heroin-busters-1977.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Heroin Busters</h2>
+              <p>Directed by Enzo G. Castellari</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+An Italian policeman goes undercover to break up an international heroin smuggling ring, and butts heads with a hot-tempered Interpol agent assigned to the same task.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/OcT67OpF6Gk?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2024-8-10/">Screened August 10, 2024</a> with <i>Kiss the Girls and Make Them Die</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Velocipastor Brendan Steere" data-seasons="2024 2023" data-decade="2010s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/velocipastor-2017.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Velocipastor</strong>
+          <span class="vhs-meta">2017 &middot; 75 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/velocipastor-2017.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Velocipastor</h2>
+              <p>Directed by Brendan Steere</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+After losing his parents, a priest travels to China, where he inherits a mysterious ability that allows him to turn into a dinosaur. At first horrified by this new power, a hooker convinces him to use it to fight crime. And ninjas.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/7Nyb0GqAjKM?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2024-7-27/">Screened July 27, 2024</a> with <i>Action USA</i></li>
+            
+            <li><a href="/posts/2023-7-1/">Screened July 1, 2023</a> with <i>Attack of the Beast Creatures</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Action USA John Stewart" data-seasons="2024" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/action-usa-1989.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Action USA</strong>
+          <span class="vhs-meta">1989 &middot; 97 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/action-usa-1989.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Action USA</h2>
+              <p>Directed by John Stewart</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+After her boyfriend is murdered by the gangsters whose diamonds he stole, a girl is protected by two FBI agents who plan to keep her from sharing the same fate.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/STWn5SuTovU?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2024-7-27/">Screened July 27, 2024</a> with <i>Velocipastor</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Magic Crystal Jing Wong" data-seasons="2024" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/magic-crystal-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Magic Crystal</strong>
+          <span class="vhs-meta">1986 &middot; 95 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/magic-crystal-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Magic Crystal</h2>
+              <p>Directed by Jing Wong</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+The Russians and the Hong Kong authorities are after a mysterious rock discovered in Athens, Greece, which holds strange powers.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/fAkHNyd097g?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2024-7-13/">Screened July 13, 2024</a> with <i>Righting Wrongs</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Righting Wrongs Corey Yuen" data-seasons="2024 2023 2022" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/righting-wrongs-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Righting Wrongs</strong>
+          <span class="vhs-meta">1986 &middot; 92 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/righting-wrongs-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Righting Wrongs</h2>
+              <p>Directed by Corey Yuen</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+Martial Arts legend Yuen Biao stars as Ha Ling-Ching, a respected prosecutor who has always followed the rule of law, but has recently found himself frustrated by the ineffectiveness of the court system. Ha is pushed over the edge by the murder of a key witness in a trial along with the witness's entire family. Fed up with the court's inability to punish the guilty and protect the innocent, Ha decides to take the law into his own hands and eliminate those responsible for the murders. 
+<br/><br/>
+Soon, Ha's actions catch the interest of C.I.D. Senior Inspector Cindy See (Cynthia Rothrock) and her slovenly new partner known as Stink Egg (Corey Yuen). While trying to stop Ha, Cindy uncovers who is really behind the recent murders and the two must put aside their differences in order to take down the criminal organization before they go unpunished.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/H9-VDN5Qsmo?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2024-7-13/">Screened July 13, 2024</a> with <i>Magic Crystal</i></li>
+            
+            <li><a href="/posts/2023-6-17/">Screened June 17, 2023</a> with <i>Stone Cold</i></li>
+            
+            <li><a href="/posts/2022-8-20/">Screened August 20, 2022</a> with <i>Miami Connection</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Basket Case Frank Henenlotter" data-seasons="2024" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/basket-case-1982.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Basket Case</strong>
+          <span class="vhs-meta">1982 &middot; 91 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/basket-case-1982.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Basket Case</h2>
+              <p>Directed by Frank Henenlotter</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+A young man carrying a big basket that contains his extremely deformed, formerly conjoined twin brother seeks vengeance on the doctors who separated them against their will.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/MOEfM6KesU8?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2024-6-22/">Screened June 22, 2024</a> with <i>Frankenhooker</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Frankenhooker Frank Henenlotter" data-seasons="2024 2023" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/frankenhooker-1990.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Frankenhooker</strong>
+          <span class="vhs-meta">1990 &middot; 85 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/frankenhooker-1990.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Frankenhooker</h2>
+              <p>Directed by Frank Henenlotter</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+A medical student sets out to recreate his decapitated fiancée by building her a new body made of Manhattan street prostitutes.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/8-LQ01M32LA?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2024-6-22/">Screened June 22, 2024</a> with <i>Basket Case</i></li>
+            
+            <li><a href="/posts/2023-9-30/">Screened September 30, 2023</a> with <i>Spookies</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Spookies Genie Joseph, Thomas Doran, Brendan Faulkner" data-seasons="2023" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/spookies-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Spookies</strong>
+          <span class="vhs-meta">1986 &middot; 85 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/spookies-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Spookies</h2>
+              <p>Directed by Genie Joseph, Thomas Doran, Brendan Faulkner</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+A wicked sorcerer tries to sacrifice a group of people inside his house with the intention of using their vitality to keep his wife alive.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/u0tnHZ3RmBA?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2023-9-30/">Screened September 30, 2023</a> with <i>Frankenhooker</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="New York Ninja John Liu, Kurtis Spieler" data-seasons="2023 2022" data-decade="2020s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/new-york-ninja-2021.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>New York Ninja</strong>
+          <span class="vhs-meta">2021 &middot; 93 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/new-york-ninja-2021.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>New York Ninja</h2>
+              <p>Directed by John Liu, Kurtis Spieler</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+Originally shot in 1984 and not finished until 2021, New York Ninja is about a sound technician for a news station (John Liu) who becomes a vigilante ninja in New York City after his pregnant wife is murdered.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/X1wMt3fgOyM?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2023-9-2/">Screened September 2, 2023</a> with <i>American Rickshaw</i></li>
+            
+            <li><a href="/posts/2022-6-4/">Screened June 4, 2022</a> with <i>Stone Cold</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Game of Survival Armand Gazarian" data-seasons="2023" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/game-of-survival-1989.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Game of Survival</strong>
+          <span class="vhs-meta">1989 &middot; 76 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/game-of-survival-1989.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Game of Survival</h2>
+              <p>Directed by Armand Gazarian</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+A warrior from another planet must battle six opponents from different parts of the universe.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/kXgpNnpmSVg?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2023-8-19/">Screened August 19, 2023</a> with <i>Alien Private Eye</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Undefeatable Godfrey Ho" data-seasons="2023" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/undefeatable-1993.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Undefeatable</strong>
+          <span class="vhs-meta">1993 &middot; 92 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/undefeatable-1993.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Undefeatable</h2>
+              <p>Directed by Godfrey Ho</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+Kristi Jones avenges her sister's death at the hands of a crazed martial arts rapist with alarming mommy issues.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/n5VlksZ6-DI?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2023-7-29/">Screened July 29, 2023</a> with <i>Raw Force</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Raw Force Edward D. Murphy" data-seasons="2023" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/raw-force-1981.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Raw Force</strong>
+          <span class="vhs-meta">1981 &middot; 86 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/raw-force-1981.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Raw Force</h2>
+              <p>Directed by Edward D. Murphy</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+A group of martial-arts students is heading to an island that supposedly is home to the ghosts of martial artists who have lost their honor. A Hitler lookalike and his gang are running a female-slavery operation on the island as well. When the two groups meet, all sorts of crazy things happen, involving cannibal monks, piranhas, zombies, and more.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/oKZ-NjAzh0w?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2023-7-29/">Screened July 29, 2023</a> with <i>Undefeatable</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Primal Rage Patrick Magee" data-seasons="2023" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/primal-rage-1988.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Primal Rage</strong>
+          <span class="vhs-meta">1988 &middot; 91 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/primal-rage-1988.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Primal Rage</h2>
+              <p>Directed by Patrick Magee</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+A scientist at a Florida university inadvertently creates a "rage virus" while performing experiments intended to restore dead brain tissue in baboons. When a journalist for the college paper breaks into the campus lab, he's bitten by one of the infected baboons; the virus soon spreads to a trio of rapists and a valley girl, all of whom go on killing sprees.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/nwJqWwq99as?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2023-7-15/">Screened July 15, 2023</a> with <i>Twisted Pair</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Twisted Pair m2IV0BajqAk" data-seasons="2023" data-decade="2010s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/twisted-pair-2018.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Twisted Pair</strong>
+          <span class="vhs-meta">2018 &middot; 89 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/twisted-pair-2018.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Twisted Pair</h2>
+              <p>Directed by m2IV0BajqAk</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+Identical twin brothers become hybrid A.I entities, yet torn in different directions to achieve justice for humanity.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/S2BfsbZOuTI?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2023-7-15/">Screened July 15, 2023</a> with <i>Primal Rage</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Attack of the Beast Creatures Michael Stanley" data-seasons="2023" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/attack-of-the-beast-creatures-1985.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Attack of the Beast Creatures</strong>
+          <span class="vhs-meta">1985 &middot; 82 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/attack-of-the-beast-creatures-1985.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Attack of the Beast Creatures</h2>
+              <p>Directed by Michael Stanley</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+A group of shipwreck victims find themselves stranded on an uncharted island where they encounter demonic alien Cabbage Patch dolls made up to look like Marilyn Manson.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/4NJxTNBSD1c?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2023-7-1/">Screened July 1, 2023</a> with <i>Velocipastor</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Stone Cold Craig R. Baxley" data-seasons="2023 2022" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/stone-cold-1991.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Stone Cold</strong>
+          <span class="vhs-meta">1991 &middot; 92 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/stone-cold-1991.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Stone Cold</h2>
+              <p>Directed by Craig R. Baxley</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+A tough Alabama cop is blackmailed by the FBI into going undercover in a violent Mississippi biker gang.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/1bNfag1hosI?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2023-6-17/">Screened June 17, 2023</a> with <i>Righting Wrongs</i></li>
+            
+            <li><a href="/posts/2022-6-4/">Screened June 4, 2022</a> with <i>New York Ninja</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Slaughter Day Brent Cousins" data-seasons="2022" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/slaughter-day-1991.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Slaughter Day</strong>
+          <span class="vhs-meta">1991 &middot; 58 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/slaughter-day-1991.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Slaughter Day</h2>
+              <p>Directed by Brent Cousins</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+In the rural recesses of Hawaii, a pair of friends must fight an ancient evil force brought to life by an occult book that possesses a group of construction workers, turning them into murderous maniacs.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/OBbUIk1DRBw?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-10-15/">Screened October 15, 2022</a> with <i>Night of the Creeps</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Night of the Creeps Fred Dekker" data-seasons="2022" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/night-of-the-creeps-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Night of the Creeps</strong>
+          <span class="vhs-meta">1986 &middot; 88 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/night-of-the-creeps-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Night of the Creeps</h2>
+              <p>Directed by Fred Dekker</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+In 1959, an alien experiment crashes to earth and infects a fraternity member. They freeze the body, but in the modern day, two geeks pledging a fraternity accidentally thaw the corpse, which proceeds to infect the campus with parasites that transform their hosts into killer zombies.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/_PmPuYg6nqM?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-10-15/">Screened October 15, 2022</a> with <i>Slaughter Day</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Slaughter High George Dugdale, Mark Ezra, Peter Litten" data-seasons="2022" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/slaughter-high-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Slaughter High</strong>
+          <span class="vhs-meta">1986 &middot; 90 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/slaughter-high-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Slaughter High</h2>
+              <p>Directed by George Dugdale, Mark Ezra, Peter Litten</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+Eight people with unintelligible accents are invited to their old high school for their ten-year reunion where a fellow former student, disfigured from a prank gone wrong, is out to seek revenge.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/MiAkcF18y9g?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-10-1/">Screened October 1, 2022</a> with <i>Horror High</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Horror High Larry N. Stouffer" data-seasons="2022" data-decade="1970s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/horror-high-1973.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Horror High</strong>
+          <span class="vhs-meta">1973 &middot; 85 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/horror-high-1973.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Horror High</h2>
+              <p>Directed by Larry N. Stouffer</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+A shock-filled tale of a serious and shy but brilliant science student who, when wrongfully forced to consume a new drug he'd created, becomes a modern day Jekyll and Hyde.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/yJBz_hsVg5g?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-10-1/">Screened October 1, 2022</a> with <i>Slaughter High</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Uninvited Greydon Clark" data-seasons="2022" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/uninvited-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Uninvited</strong>
+          <span class="vhs-meta">1987 &middot; 91 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/uninvited-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Uninvited</h2>
+              <p>Directed by Greydon Clark</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+A cat infected with a genetically engineered virus escapes from a lab and goes on a killing spree, finding its way onboard a shady businessman's yacht loaded with young guests.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/NLzodptxQcQ?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-9-17/">Screened September 17, 2022</a> with <i>Carnosaur 2</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Carnosaur 2 Louis Morneau" data-seasons="2022" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/carnosaur-2-1995.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Carnosaur 2</strong>
+          <span class="vhs-meta">1995 &middot; 83 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/carnosaur-2-1995.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Carnosaur 2</h2>
+              <p>Directed by Louis Morneau</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+A team of scientists go to a nuclear mining facility to investigate a possible meltdown and instead find a large amount of cloned dinosaurs.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/hg4IMbfwIBc?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-9-17/">Screened September 17, 2022</a> with <i>Uninvited</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Black Roses John Fasano" data-seasons="2022" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/black-roses-1988.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Black Roses</strong>
+          <span class="vhs-meta">1988 &middot; 90 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/black-roses-1988.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Black Roses</h2>
+              <p>Directed by John Fasano</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+Demons hypnotize the general public by posing as a rock and roll band.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/E-Ld4uYWsyQ?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-9-3/">Screened September 3, 2022</a> with <i>Rock and Roll Nightmare</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Rock and Roll Nightmare John Fasano" data-seasons="2022" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/rock-and-roll-nightmare-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Rock and Roll Nightmare</strong>
+          <span class="vhs-meta">1987 &middot; 83 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/rock-and-roll-nightmare-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Rock and Roll Nightmare</h2>
+              <p>Directed by John Fasano</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+At a farmhouse in the middle of nowhere, a hopeful hair-metal band seeking inspiration to record their upcoming new LP will soon find themselves in a furious confrontation against the Prince of Darkness himself.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/kM6pHvuf6vg?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-9-3/">Screened September 3, 2022</a> with <i>Black Roses</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Miami Connection Woo-Sang Park, Y.K. Kim" data-seasons="2022" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/miami-connection-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Miami Connection</strong>
+          <span class="vhs-meta">1987 &middot; 86 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/miami-connection-1987.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Miami Connection</h2>
+              <p>Directed by Woo-Sang Park, Y.K. Kim</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+Dragon Sound, the house band at Orlando's #1 nightclub is made up of five orphans and university classmates, all of whom are experts in Taekwondo, with a musical mission to share the importance of love and friendship. Lead singer John is engaged in a budding romance with Jane, sister of Jeff, a kingpin in one of Florida's toughest drug pushing gangs. A resentful rival band enlists the help of Jeff and his crew of violent, motorcycle riding thugs to exact vengeance for their bruised egos, against Dragon Sound. The five best friends are soon forced to put their fighting skills to the ultimate test, not just to defend themselves, but their entire community from the iron grip held over it by these narcotics trafficking hooligans.
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/tDFiqhRlKXA?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-8-20/">Screened August 20, 2022</a> with <i>Righting Wrongs</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Samurai Cop Amir Shervan" data-seasons="2022" data-decade="1990s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/samurai-cop-1991.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Samurai Cop</strong>
+          <span class="vhs-meta">1991 &middot; 96 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/samurai-cop-1991.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Samurai Cop</h2>
+              <p>Directed by Amir Shervan</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+Joe Marshall and Frank Washington are two tenacious police detectives who seek at all costs to stop the Katana, a renegade Yakuza gang composed of violent and sadistic killers who want to lead the drug trade in Los Angeles.
+<br/><br/>
+This is the RiffTrax Live version
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/tmo7HfCm7Eo?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-7-23/">Screened July 23, 2022</a> with <i>Alien Private Eye</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="The Human Tornado Rudy Ray Moore" data-seasons="2022" data-decade="1970s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/the-human-tornado-1976.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>The Human Tornado</strong>
+          <span class="vhs-meta">1976 &middot; 96 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/the-human-tornado-1976.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>The Human Tornado</h2>
+              <p>Directed by Rudy Ray Moore</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+Dolemite flees to California, where he helps Queen Bee and her Kung Fu prostitutes battle a local gangster.
+<br/><br/>
+Trailer NSFW
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/TfgKJ9G_2fg?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-7-9/">Screened July 9, 2022</a> with <i>Petey Wheatstraw</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Petey Wheatstraw Rudy Ray Moore" data-seasons="2022" data-decade="1970s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/petey-wheatstraw-1977.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Petey Wheatstraw</strong>
+          <span class="vhs-meta">1977 &middot; 94 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/petey-wheatstraw-1977.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Petey Wheatstraw</h2>
+              <p>Directed by Rudy Ray Moore</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+After being murdered by his rivals, Petey Wheatstraw is resurrected in exchange for marrying the devil's daughter, the world's ugliest woman.
+<br/><br/>
+Trailer NSFW
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/ATwbSwEwTIU?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-7-9/">Screened July 9, 2022</a> with <i>The Human Tornado</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Sleepaway Camp Robert Hiltzik" data-seasons="2022" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/sleepaway-camp-1983.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Sleepaway Camp</strong>
+          <span class="vhs-meta">1983 &middot; 84 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/sleepaway-camp-1983.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Sleepaway Camp</h2>
+              <p>Directed by Robert Hiltzik</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+After a horrible boating accident kills her family, shy, sullen Angela moves in with her eccentric Aunt Martha and protective cousin Ricky. One summer, Martha sends the kids to Camp Arawak. Soon after their arrival, bizarre, increasingly violent accidents claim the lives of various campers. Who is the twisted individual behind these murders? 
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/T9K2ARikYzE?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-6-25/">Screened June 25, 2022</a> with <i>Madman</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Madman Joe Giannone" data-seasons="2022" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/madman-1981.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Madman</strong>
+          <span class="vhs-meta">1981 &middot; 88 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/madman-1981.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Madman</h2>
+              <p>Directed by Joe Giannone</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+Years ago, Madman Marz violently murdered his family only to escape into the woods before his execution could be completed. Legend has it that anyone who calls his name above a whisper can summon him back to continue his bloody rampage. But teenage Richie, away at camp, doesn’t believe the old legend and calls his name. As night falls, strange things start happening at camp and soon Madman Marz is back, axe in hand, to finish the killing spree he started decades ago. 
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/Y5X3HqpKZJg?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-6-25/">Screened June 25, 2022</a> with <i>Sleepaway Camp</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+    <li class="vhs-tape" data-search="Hands of Steel Sergio Martino" data-seasons="2022" data-decade="1980s">
+      <details>
+        <summary class="vhs-cover">
+          <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/hands-of-steel-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+          <strong>Hands of Steel</strong>
+          <span class="vhs-meta">1986 &middot; 94 min</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            <div class="movie-poster" aria-hidden="true">
+  <img src="/posters/hands-of-steel-1986.svg" alt="" width="160" height="240" loading="lazy" decoding="async">
+</div>
+
+            <div>
+              <h2>Hands of Steel</h2>
+              <p>Directed by Sergio Martino</p>
+              
+            </div>
+          </div>
+          <div class="vhs-description">
+A cyborg is programmed to kill a scientist who holds the fate of mankind in his hands. He fails and hides in a diner in a desert run by a woman who likes him. The people who sent him are after him and so is the local arm wrestling champ.
+<br/><br/>
+Directed by Sergio Martino, director of such classics as 'American Rickshaw'
+</div>
+          <details class="movie-trailer movie-trailer-on-demand">
+<summary>
+  <span class="movie-trailer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="movie-trailer-show">Watch trailer</span>
+  <span class="movie-trailer-hide">Hide trailer</span>
+</summary>
+<div class="movie-trailer-frame">
+  <div class="movie-trailer-player" aria-busy="false"></div>
+  <p class="movie-trailer-status" role="status" hidden>Loading trailer...</p>
+</div>
+<template>
+<iframe src="https://www.youtube.com/embed/up0Dkn2sFCE?playsinline=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</template>
+</details>
+<noscript><p>Enable JavaScript to watch trailers here.</p></noscript>
+
+          <ul class="vhs-screenings">
+            
+            <li><a href="/posts/2022-6-11/">Screened June 11, 2022</a> with <i>American Rickshaw</i></li>
+            
+          </ul>
+        </div>
+      </details>
+    </li>
+    
+  </ul>
+  <dialog class="vhs-drawer" aria-label="Tape details">
+    <form method="dialog"><button class="vhs-button" autofocus>Close</button></form>
+    <div class="vhs-drawer-body"></div>
+  </dialog>
+  
+  <script defer src="/js/vhs-shelf.min.bf467e265c479908cfe0efa01adfa39df154d54dd836e16ada7d684eb6b27a7d.js" integrity="sha256-v0Z&#43;JlxHmQjP4O&#43;gGt&#43;jnfFU1U3YNuFq2n1oTrayen0="></script>
+  
+</section>
+
+    </main>
+    
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a><script>
+    const stackedTrailers = window.matchMedia("(max-width: 1199.98px)");
+
+    document.querySelectorAll(".movie-trailer").forEach(trailer => {
+        const onDemand = trailer.classList.contains("movie-trailer-on-demand");
+        const template = trailer.querySelector("template");
+        const player = trailer.querySelector(".movie-trailer-player");
+        const status = trailer.querySelector(".movie-trailer-status");
+
+        const updatePlayer = () => {
+            if (trailer.open && !player.firstElementChild) {
+                status.textContent = "Loading trailer...";
+                status.hidden = false;
+                player.setAttribute("aria-busy", "true");
+
+                const iframe = template.content.firstElementChild.cloneNode(true);
+                const finishLoading = (message = "") => {
+                    if (iframe.parentElement !== player) {
+                        return;
+                    }
+                    player.setAttribute("aria-busy", "false");
+                    status.hidden = !message;
+                    if (message) {
+                        status.textContent = message;
+                    }
+                };
+
+                iframe.addEventListener("load", () => finishLoading(), { once: true });
+                iframe.addEventListener("error", () => finishLoading(
+                    onDemand || stackedTrailers.matches
+                        ? "The trailer couldn't load. Close and reopen it to try again."
+                        : "The trailer couldn't load. Reload the page to try again."
+                ), { once: true });
+                player.replaceChildren(iframe);
+            } else if (!trailer.open) {
+                player.replaceChildren();
+                player.setAttribute("aria-busy", "false");
+                status.hidden = true;
+            }
+        };
+
+        const updateLayout = () => {
+            trailer.open = !stackedTrailers.matches;
+            updatePlayer();
+        };
+
+        trailer.addEventListener("toggle", updatePlayer);
+        if (!onDemand) {
+            stackedTrailers.addEventListener("change", updateLayout);
+            updateLayout();
+        }
+    });
+</script>
+
+
+<script>
+    let menu = document.getElementById('menu')
+    if (menu) {
+        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    const themeToggle = document.getElementById("theme-toggle");
+    themeToggle.setAttribute("aria-pressed", String(document.body.classList.contains("dark")));
+    themeToggle.addEventListener("click", () => {
+        const dark = document.body.classList.toggle("dark");
+        themeToggle.setAttribute("aria-pressed", String(dark));
+        localStorage.setItem("pref-theme", dark ? "dark" : "light");
+    });
+</script>
+</body>
+
+</html>
