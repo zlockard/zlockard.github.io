@@ -1,0 +1,10 @@
+{{- with . }}
+<section class="movie-trivia vhs-info-panel">
+  <h3>Movie facts</h3>
+  <ul>
+    {{- range . }}
+    <li>{{ .text }}{{ with .source }} <a class="movie-trivia-source" href="{{ . }}">Source</a>{{ end }}</li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}

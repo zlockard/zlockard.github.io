@@ -11,12 +11,13 @@
       {{- $features := sort . "ordinal" -}}
       {{- $season := $page.Date.Format "2006" -}}
       {{- $seasons = $seasons | append $season -}}
-      {{- range $index, $movie := $features -}}
-        {{- $key := printf "%s|%v" (lower (trim .title " ")) .year -}}
+      {{- range $index, $feature := $features -}}
+        {{- $key := $feature.id -}}
+        {{- $movie := index site.Data.movies $key -}}
         {{- $companions := slice -}}
         {{- range $other, $feature := $features -}}
           {{- if ne $other $index -}}
-            {{- $companions = $companions | append $feature.title -}}
+            {{- $companions = $companions | append (index site.Data.movies $feature.id).title -}}
           {{- end -}}
         {{- end -}}
         {{- $screening := dict "season" $season "date" ($page.Date.Format "January 2, 2006") "url" $page.RelPermalink "companions" $companions -}}
@@ -25,8 +26,8 @@
           {{- $catalog = merge $catalog (dict $key (merge $entry (dict "screenings" ($entry.screenings | append $screening)))) -}}
         {{- else -}}
           {{- $decade := "" -}}
-          {{- if findRE `^[0-9]{4}$` (string .year) -}}
-            {{- $decade = printf "%s0s" (substr (string .year) 0 3) -}}
+          {{- if findRE `^[0-9]{4}$` (string $movie.year) -}}
+            {{- $decade = printf "%s0s" (substr (string $movie.year) 0 3) -}}
             {{- $decades = $decades | append $decade -}}
           {{- end -}}
           {{- $catalog = merge $catalog (dict $key (merge $movie (dict "screenings" (slice $screening) "decade" $decade))) -}}

@@ -24,7 +24,7 @@ draft = false
 
 The `event` container takes no title or type parameters. Titles belong to its
 content objects: use the optional `title` on `party` for a party heading, or
-the existing `title` on `moviesummary` for a movie name.
+the `title` in the movie's data file for a movie name.
 
 ## Post boxes
 
@@ -43,7 +43,7 @@ set it to `false` to keep the normal box. Individual post pages are unaffected.
 ## Parties
 
 A `party` contains an optional title and a Markdown description. Its title,
-content alignment, and spacing use the same layout and styles as `moviesummary`:
+content alignment, and spacing use the same layout and styles as movie summaries:
 
 ```text
 {{<event>}}
@@ -85,14 +85,15 @@ and the shelf's search field and dropdowns are the same height.
 The header's **VHS Shelf** cassette badge opens `/vhs-shelf/`. Hugo builds the shelf
 from published, past movie-night posts; there's no separate list to maintain.
 Draft events are excluded even when previewing the site with `--buildDrafts`.
-The shelf uses the title and release year to group repeat screenings. It shows
-the latest write-up and links to each screening, including its other features.
-Use the existing `movie`, `moviesummary`, and optional `movietrailer` shortcodes
-to add a movie. Search, filters, and Mystery Tape run in the browser; the shelf
-and screening links also work without JavaScript.
+The shelf groups repeat screenings by movie ID. It shows the shared write-up and
+links each screening date to its event, with companion films listed in a **Screenings**
+panel styled like **Movie facts**. Search, filters, and
+Mystery Tape run in the browser; the shelf and screening links also work
+without JavaScript.
 
-On the shelf, **Watch trailer** opens the YouTube player inside the tape details
-on desktop and mobile. The player loads only when opened, without autoplay.
+On the shelf, **Watch trailer** sits directly below the movie's title and credits
+and opens the YouTube player inline on desktop and mobile. The player loads only
+when opened, without autoplay.
 Hiding the trailer or closing the tape details unloads the player.
 The shared player fills the available width without overflowing, stays at least
 200 pixels tall on phones, and requests inline playback rather than fullscreen.
@@ -101,21 +102,52 @@ side drawer, giving the player more room on tablets in landscape.
 
 ## Movie nights
 
-A movie night is simply an event containing movies. Each `movie` provides its
-own table layout, using `moviesummary` and an optional `movietrailer`:
+A movie night is an event containing movie IDs, in screening order:
 
 ```text
 {{<event>}}
-{{<movie>}}
-{{<moviesummary title="Movie Title" year="2027" length="90">}}
-A short description of the movie.
-{{</moviesummary>}}
-{{<movietrailer YOUTUBE_VIDEO_ID>}}
-{{</movie>}}
+{{<movie id="savage-beach-1989">}}
+{{<movie id="malibu-express-1985">}}
 {{</event>}}
 ```
 
-Below 1200px, `movietrailer` displays a keyboard-accessible, ticket-style
+Each ID is the filename (without `.yaml`) in [data/movies](./data/movies).
+For a new film, create a file named `title-year.yaml` and use the same ID in
+every screening. Existing movies can be booked again without duplicating
+their metadata.
+
+```yaml
+title: "Movie Title"
+year: 2027
+length: 90
+director: "Director Name"
+rating: "PG"
+imdb: "tt1234567"
+poster: "/posters/movie-title-2027.svg"
+trailer: "YOUTUBE_ID"
+summary: |-
+  A short description. Simple HTML such as <em>italics</em> is supported.
+facts:
+  - text: "One plain-text fact on a single line."
+    source: "https://example.com/production-notes"
+```
+
+`title` and `year` identify the film for readers; `length` is in minutes.
+Omit any optional field you don't have. `trailer` and `botw` take YouTube video
+IDs. For `facts`, aim for three to five single-sentence entries. Cite a source
+that supports each claim, and leave out anything you can't verify. Only the
+VHS Shelf shows a **Movie facts** section, visible as soon as the tape details
+open; event pages and listings omit it.
+
+When a particular event needs a different trailer, write-up, or badge, give the
+movie file a `variants` mapping keyed by a descriptive name (existing variants
+use the event's filename, such as `"2026-7-25"`). Put only the overridden fields
+under that key and select it with
+`{{<movie id="women-on-the-run-1993" variant="2026-7-25">}}`. The VHS Shelf
+continues to use the main entry. A reference to a missing movie or variant fails
+the build.
+
+Below 1200px, a trailer displays a keyboard-accessible, ticket-style
 **Watch trailer** button below the movie's details. Opening it loads the YouTube
 player inline, without autoplay or animation. **Hide trailer** removes the player
 to stop playback; reopening loads a fresh player. On an initial mobile page load,
@@ -131,7 +163,7 @@ it indicates iframe loading, not YouTube's subsequent video buffering. Reported
 iframe errors display a retry instruction. There is no separate YouTube link.
 Without JavaScript, a message explains that it is needed to watch trailers here.
 Inline player loading, loading status, and breakpoint changes are handled by
-`layouts/partials/extend_footer.html`; existing shortcode calls need no changes.
+`layouts/partials/extend_footer.html`.
 
 Movies have no visible feature-number labels. An **And then...** divider appears
 before the second and subsequent movies within each `event`; parties do not
@@ -154,16 +186,8 @@ stays consistent. Sleeve titles are rasterized and cassette labels use fitted
 vector outlines, so visitors do not need the fonts used to draw them. No fonts
 are downloaded and the site's typography is unchanged. These do not use TMDB
 assets or require TMDB attribution.
-To select artwork, add an optional `poster` to `moviesummary`. New movies without
-this parameter retain the automatic title-and-year mockup:
-
-```text
-{{<moviesummary title="Movie Title" year="2027" length="90" poster="/posters/movie-title.jpg">}}
-A short description of the movie.
-{{</moviesummary>}}
-```
-
-Put local poster files under `static/posters/`. Poster images are lazy-loaded,
+Set `poster` in the movie's YAML file, or omit it to use the automatic
+title-and-year mockup. Put local poster files under `static/posters/`. Poster images are lazy-loaded,
 and the full movie title always remains readable beside the poster.
 
 The [complete comparison gallery](static/posters/prototypes/collection-comparison.html)
@@ -181,7 +205,8 @@ title treatments loosely echo the type styles and colors of the IMDb reference
 posters, using local fonts rather than traced logos or copied poster assets. The
 gallery includes large, 84px, and 72px views with light/dark backgrounds.
 
-The optional `movietag` image (for example, `movietag="/events/bestof.png"`)
+The optional `movietag` image in a screening variant
+(for example, `movietag: "/events/bestof.png"`)
 is centered directly above the summary text, independently of the poster and
 movie details. Put local tag images under `static/`; they scale down to fit on
 small screens.

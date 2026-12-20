@@ -1,13 +1,24 @@
-<!-- movie  -->
+{{- $id := .Get "id" -}}
+{{- if not $id -}}
+  {{- errorf "%s: movie shortcode requires an id matching a file in data/movies" .Position -}}
+{{- end -}}
+{{- $movie := index (site.Data.movies | default dict) $id -}}
+{{- if not $movie -}}
+  {{- errorf "%s: no movie data found for %q" .Position $id -}}
+{{- end -}}
+{{- $screening := $movie -}}
+{{- with .Get "variant" -}}
+  {{- with index ($movie.variants | default dict) . -}}
+    {{- $screening = merge $movie . -}}
+  {{- else -}}
+    {{- errorf "%s: movie %q has no variant %q" $.Position $id . -}}
+  {{- end -}}
+{{- end -}}
+{{- .Page.Store.SetInMap "shelf-features" (string .Ordinal) (dict "id" $id "ordinal" .Ordinal) -}}
 {{- $number := 1 -}}
 {{- with .Parent -}}
   {{- .Scratch.Add "movie-feature-count" 1 -}}
   {{- $number = .Scratch.Get "movie-feature-count" -}}
-{{- end -}}
-{{- $inner := .Inner -}}
-{{- with .Scratch.Get "shelf-summary" -}}
-  {{- $feature := merge . (dict "trailer" ($.Scratch.Get "shelf-trailer") "ordinal" $.Ordinal) -}}
-  {{- $.Page.Store.SetInMap "shelf-features" (string $.Ordinal) $feature -}}
 {{- end -}}
 {{- if gt $number 1 }}
 <div class="feature-intermission"><span>And then...</span></div>
@@ -15,7 +26,12 @@
 <div class="movie-feature">
 <table class="movie-night">
 <tr>
-{{ $inner }}
+{{ partial "movie_summary.html" $screening }}
+{{ with $screening.trailer }}
+<td class="movie-object movie-clip">
+{{ partial "movie_trailer.html" (dict "id" .) }}
+</td>
+{{ end }}
 </tr>
 </table>
 </div>

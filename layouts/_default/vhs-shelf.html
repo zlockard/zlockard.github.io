@@ -43,13 +43,17 @@
               {{ with .rating }}<p>Rating: {{ . }}</p>{{ end }}
             </div>
           </div>
-          {{ with .summary }}<div class="vhs-description">{{ . }}</div>{{ end }}
           {{ with .trailer }}{{ partial "movie_trailer.html" (dict "id" . "onDemand" true) }}{{ end }}
-          <ul class="vhs-screenings">
-            {{ range .screenings }}
-            <li><a href="{{ .url }}">Screened {{ .date }}</a>{{ with .companions }} with <i>{{ delimit . ", " " and " }}</i>{{ end }}</li>
-            {{ end }}
-          </ul>
+          {{ with .summary }}<div class="vhs-description">{{ . | safeHTML }}</div>{{ end }}
+          {{ partial "movie_facts.html" .facts }}
+          <section class="vhs-screenings vhs-info-panel">
+            <h3>Screenings</h3>
+            <ul>
+              {{ range .screenings }}
+              <li><a href="{{ .url }}">{{ .date }}</a>{{ with .companions }} with <i>{{ delimit . ", " " and " }}</i>{{ end }}</li>
+              {{ end }}
+            </ul>
+          </section>
         </div>
       </details>
     </li>

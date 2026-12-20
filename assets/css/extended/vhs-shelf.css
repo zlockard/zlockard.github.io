@@ -210,22 +210,49 @@ body.dark .vhs-shelf {
     display: none;
 }
 
-.vhs-description,
-.vhs-screenings {
+.vhs-description {
     margin: 14px 0;
+}
+
+.vhs-info-panel {
+    margin: 16px 0;
+    padding: 12px 14px;
+    border-inline-start: 3px solid var(--vhs-accent);
+    border-radius: 4px;
+    background: var(--code-bg);
+}
+
+.vhs-info-panel h3 {
+    margin-bottom: 8px;
+    color: var(--primary);
+    font-size: 15px;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+.vhs-info-panel ul {
+    padding-inline-start: 1.25em;
+    list-style: disc;
+}
+
+.vhs-info-panel li + li {
+    margin-top: 8px;
+}
+
+.vhs-info-panel li::marker {
+    color: var(--vhs-accent);
+}
+
+.movie-trivia-source {
+    margin-inline-start: 4px;
+    color: var(--vhs-accent);
+    font-size: .85em;
+    text-decoration: underline;
 }
 
 .vhs-details .movie-trailer > summary {
     display: flex;
     font-size: 15px;
-}
-
-.vhs-screenings {
-    list-style: none;
-}
-
-.vhs-screenings li + li {
-    margin-top: 8px;
 }
 
 .vhs-screenings a {

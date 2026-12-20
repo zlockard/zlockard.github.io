@@ -1,0 +1,40 @@
+<td valign="top" class="movie-object">
+<div class="movie-heading">
+{{ partial "movie_poster.html" . }}
+<div class="movie-information">
+<div class="movie-name">{{ .title }}</div>
+<div class="movie-attrib">
+
+<div class="movie-facts">
+{{ with .year }}<span class="movie-fact">{{ . }}</span>{{ end }}
+{{ with .length }}<span class="movie-fact">{{ . }} min</span>{{ end }}
+{{ with .rating }}<span class="movie-fact">Rating: {{ . }}</span>{{ end }}
+</div>
+
+{{- with .director }}
+<p class="movie-director">Director: {{ . }}</p>
+{{- end }}
+{{- if or .botw .imdb }}
+<div>
+{{- end }}
+{{- with .botw }}
+<a href="http://youtube.com/watch?v={{ . }}" target="_blank" rel="noopener noreferrer" class="link-button">BOTW</a>
+{{- end }}
+{{- with .imdb }}
+<a href="http://imdb.com/title/{{ . }}" target="_blank" rel="noopener noreferrer" class="link-button">IMDB</a>
+{{- end }}
+
+{{- if or .botw .imdb }}
+</div>
+{{- end }}
+
+</div>
+</div>
+</div>
+<div class="movie-summary" height="*">
+{{- with .movietag }}
+<img class="movie-tag" src="{{ . | relURL }}" alt="">
+{{- end }}
+{{ .summary | safeHTML }}
+</div>
+</td>
