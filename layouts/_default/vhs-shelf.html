@@ -1,0 +1,68 @@
+{{ define "main" }}
+{{ $catalog := partial "vhs_catalog.html" . }}
+<section class="vhs-shelf" aria-labelledby="vhs-title">
+  <header class="vhs-header">
+    <div>
+      <h1 id="vhs-title">{{ .Title }}</h1>
+      <p>{{ .Description }}</p>
+    </div>
+    <button class="vhs-button" id="vhs-mystery" type="button" hidden>Mystery Tape</button>
+  </header>
+  {{ with $catalog.movies }}
+  <div class="vhs-filters" hidden>
+    <label>Search <input id="vhs-search" type="search" placeholder="Title or director"></label>
+    <label>Season
+      <select id="vhs-season">
+        <option value="">All seasons</option>
+        {{ range $catalog.seasons }}<option>{{ . }}</option>{{ end }}
+      </select>
+    </label>
+    <label>Release decade
+      <select id="vhs-decade">
+        <option value="">All decades</option>
+        {{ range $catalog.decades }}<option>{{ . }}</option>{{ end }}
+      </select>
+    </label>
+  </div>
+  <p class="vhs-count" role="status" id="vhs-count">{{ len . }} movies</p>
+  <ul class="vhs-grid">
+    {{ range . }}
+    <li class="vhs-tape" data-search="{{ .title }} {{ .director }}" data-seasons="{{ delimit (uniq (apply .screenings "index" "." "season")) " " }}" data-decade="{{ .decade }}">
+      <details>
+        <summary class="vhs-cover">
+          {{ partial "movie_poster.html" . }}
+          <strong>{{ .title }}</strong>
+          <span class="vhs-meta">{{ .year }}{{ if and .year .length }} &middot; {{ end }}{{ with .length }}{{ . }} min{{ end }}</span>
+        </summary>
+        <div class="vhs-details">
+          <div class="vhs-details-heading">
+            {{ partial "movie_poster.html" . }}
+            <div>
+              <h2>{{ .title }}</h2>
+              {{ with .director }}<p>Directed by {{ . }}</p>{{ end }}
+              {{ with .rating }}<p>Rating: {{ . }}</p>{{ end }}
+            </div>
+          </div>
+          {{ with .summary }}<div class="vhs-description">{{ . }}</div>{{ end }}
+          {{ with .trailer }}{{ partial "movie_trailer.html" (dict "id" . "onDemand" true) }}{{ end }}
+          <ul class="vhs-screenings">
+            {{ range .screenings }}
+            <li><a href="{{ .url }}">Screened {{ .date }}</a>{{ with .companions }} with <i>{{ delimit . ", " " and " }}</i>{{ end }}</li>
+            {{ end }}
+          </ul>
+        </div>
+      </details>
+    </li>
+    {{ end }}
+  </ul>
+  <dialog class="vhs-drawer" aria-label="Tape details">
+    <form method="dialog"><button class="vhs-button" autofocus>Close</button></form>
+    <div class="vhs-drawer-body"></div>
+  </dialog>
+  {{ $script := resources.Get "js/vhs-shelf.js" | minify | fingerprint }}
+  <script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
+  {{ else }}
+  <p>No screenings on the shelf yet.</p>
+  {{ end }}
+</section>
+{{ end }}

@@ -73,6 +73,32 @@ The class uses 24px, extra-bold lettering with an orange fill and a 2px black ou
 preserving the title's left alignment. Omit `titleclass` for the normal title
 style. The CSS class can also be reused on other text elements.
 
+## VHS Shelf
+
+The projector-style switch beside the cassette badge toggles dark mode and
+remembers the selected theme in the browser. The badge, shelf, filters, and tape
+details all follow that choice and use the same palette as the event cards and
+year navigation, with a Midnight Teal accent on the cassette icon, toggle knob,
+shelf border, and Mystery Tape button. The header controls share one height,
+and the shelf's search field and dropdowns are the same height.
+
+The header's **VHS Shelf** cassette badge opens `/vhs-shelf/`. Hugo builds the shelf
+from published, past movie-night posts; there's no separate list to maintain.
+Draft events are excluded even when previewing the site with `--buildDrafts`.
+The shelf uses the title and release year to group repeat screenings. It shows
+the latest write-up and links to each screening, including its other features.
+Use the existing `movie`, `moviesummary`, and optional `movietrailer` shortcodes
+to add a movie. Search, filters, and Mystery Tape run in the browser; the shelf
+and screening links also work without JavaScript.
+
+On the shelf, **Watch trailer** opens the YouTube player inside the tape details
+on desktop and mobile. The player loads only when opened, without autoplay.
+Hiding the trailer or closing the tape details unloads the player.
+The shared player fills the available width without overflowing, stays at least
+200 pixels tall on phones, and requests inline playback rather than fullscreen.
+Below 1200px, tape details open across the shelf instead of in the desktop
+side drawer, giving the player more room on tablets in landscape.
+
 ## Movie nights
 
 A movie night is simply an event containing movies. Each `movie` provides its
@@ -89,7 +115,7 @@ A short description of the movie.
 {{</event>}}
 ```
 
-Below 1024px, `movietrailer` displays a keyboard-accessible, ticket-style
+Below 1200px, `movietrailer` displays a keyboard-accessible, ticket-style
 **Watch trailer** button below the movie's details. Opening it loads the YouTube
 player inline, without autoplay or animation. **Hide trailer** removes the player
 to stop playback; reopening loads a fresh player. On an initial mobile page load,
@@ -222,11 +248,11 @@ navigation, edit/canonical footer links, code-copy buttons, Chroma stylesheets,
 unused theme shortcodes, and non-English translations have been removed.
 Generic Markdown typography and image rendering are still supported.
 
-Movie details and trailers sit side by side on desktop and stack below 1024px.
-Trailers use a 560px-wide cell, constrained to the available content width when
-stacked, and keep a 16:9 aspect ratio. Card padding cannot crop them. Responsive
-sizing and the mobile disclosure work without JavaScript; loading the inline
-player requires it. The same 1023.98px media query drives CSS and player loading.
+Movie details and trailers sit side by side at 1200px or wider and stack at
+narrower widths. Trailers use a 560px-wide cell side by side and the full
+available content width when stacked. The player uses a 16:9 frame unless its
+200px minimum height takes precedence. The same 1199.98px media query drives CSS
+and player loading.
 
 After changing CSS, increment `params.assets.styleSheetVersion` in `hugo.toml`
 to invalidate cached stylesheets. Keep the PaperMod license and CSS attribution

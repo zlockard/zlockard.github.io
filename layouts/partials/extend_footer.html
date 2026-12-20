@@ -1,7 +1,8 @@
 <script>
-    const mobileTrailers = window.matchMedia("(max-width: 1023.98px)");
+    const stackedTrailers = window.matchMedia("(max-width: 1199.98px)");
 
     document.querySelectorAll(".movie-trailer").forEach(trailer => {
+        const onDemand = trailer.classList.contains("movie-trailer-on-demand");
         const template = trailer.querySelector("template");
         const player = trailer.querySelector(".movie-trailer-player");
         const status = trailer.querySelector(".movie-trailer-status");
@@ -26,7 +27,7 @@
 
                 iframe.addEventListener("load", () => finishLoading(), { once: true });
                 iframe.addEventListener("error", () => finishLoading(
-                    mobileTrailers.matches
+                    onDemand || stackedTrailers.matches
                         ? "The trailer couldn't load. Close and reopen it to try again."
                         : "The trailer couldn't load. Reload the page to try again."
                 ), { once: true });
@@ -39,12 +40,14 @@
         };
 
         const updateLayout = () => {
-            trailer.open = !mobileTrailers.matches;
+            trailer.open = !stackedTrailers.matches;
             updatePlayer();
         };
 
         trailer.addEventListener("toggle", updatePlayer);
-        mobileTrailers.addEventListener("change", updateLayout);
-        updateLayout();
+        if (!onDemand) {
+            stackedTrailers.addEventListener("change", updateLayout);
+            updateLayout();
+        }
     });
 </script>

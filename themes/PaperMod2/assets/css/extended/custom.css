@@ -108,12 +108,6 @@ table.movie-night td {
     max-width: 100%;
 }
 
-.movie-clip iframe {
-    display: block;
-    height: auto;
-    aspect-ratio: 16 / 9;
-}
-
 .movie-trailer > summary {
     display: none;
     align-items: center;
@@ -191,8 +185,21 @@ table.movie-night td {
 
 .movie-trailer-frame {
     position: relative;
+    width: 100%;
     aspect-ratio: 16 / 9;
+    min-height: 200px;
     background: var(--code-bg);
+}
+
+.movie-trailer-player {
+    position: absolute;
+    inset: 0;
+}
+
+.movie-trailer-player iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
 }
 
 .movie-trailer .movie-trailer-status {
@@ -204,6 +211,7 @@ table.movie-night td {
     color: var(--primary);
     font-weight: bold;
     text-align: center;
+    pointer-events: none;
 }
 
 .movie-trailer-status:not([hidden]) {
@@ -211,7 +219,7 @@ table.movie-night td {
     place-items: center;
 }
 
-@media (max-width: 1023.98px) {
+@media (max-width: 1199.98px) {
     .movie-night tr {
         display: block;
     }
@@ -387,7 +395,10 @@ table.movie-night td {
 }
 
 .season-navigation a {
+    display: inline-flex;
+    align-items: center;
     flex-shrink: 0;
+    height: var(--header-control-height);
     padding: 5px 12px;
     border: 1px solid var(--border);
     border-radius: 4px;

@@ -1,0 +1,43 @@
+{{- $catalog := dict -}}
+{{- $order := slice -}}
+{{- $seasons := slice -}}
+{{- $decades := slice -}}
+{{- range (where site.RegularPages "Section" "posts").ByDate.Reverse -}}
+  {{- if and (not .Draft) (not (.Date.After now)) (.HasShortcode "movie") -}}
+    {{- /* Rendering populates the page store from the nested movie shortcodes. */ -}}
+    {{- $content := .Content -}}
+    {{- $page := . -}}
+    {{- with .Store.GetSortedMapValues "shelf-features" -}}
+      {{- $features := sort . "ordinal" -}}
+      {{- $season := $page.Date.Format "2006" -}}
+      {{- $seasons = $seasons | append $season -}}
+      {{- range $index, $movie := $features -}}
+        {{- $key := printf "%s|%v" (lower (trim .title " ")) .year -}}
+        {{- $companions := slice -}}
+        {{- range $other, $feature := $features -}}
+          {{- if ne $other $index -}}
+            {{- $companions = $companions | append $feature.title -}}
+          {{- end -}}
+        {{- end -}}
+        {{- $screening := dict "season" $season "date" ($page.Date.Format "January 2, 2006") "url" $page.RelPermalink "companions" $companions -}}
+        {{- if isset $catalog $key -}}
+          {{- $entry := index $catalog $key -}}
+          {{- $catalog = merge $catalog (dict $key (merge $entry (dict "screenings" ($entry.screenings | append $screening)))) -}}
+        {{- else -}}
+          {{- $decade := "" -}}
+          {{- if findRE `^[0-9]{4}$` (string .year) -}}
+            {{- $decade = printf "%s0s" (substr (string .year) 0 3) -}}
+            {{- $decades = $decades | append $decade -}}
+          {{- end -}}
+          {{- $catalog = merge $catalog (dict $key (merge $movie (dict "screenings" (slice $screening) "decade" $decade))) -}}
+          {{- $order = $order | append $key -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $movies := slice -}}
+{{- range $order -}}
+  {{- $movies = $movies | append (index $catalog .) -}}
+{{- end -}}
+{{- return (dict "movies" $movies "seasons" (uniq $seasons) "decades" (sort (uniq $decades) "value" "desc")) -}}

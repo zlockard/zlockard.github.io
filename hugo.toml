@@ -3,6 +3,11 @@ languageCode = 'en-us'
 title = "Zac's Summer Movie Night"
 theme = 'papermod2'
 
+[[menus.main]]
+    name = 'VHS Shelf'
+    identifier = 'vhs-shelf'
+    pageRef = '/vhs-shelf'
+
 [markup]
     [markup.goldmark]
         [markup.goldmark.renderer]
@@ -14,4 +19,4 @@ theme = 'papermod2'
 #        text = "Zac's Summer Movie Night"
     [params.assets]
         disableFingerprinting = true
-        styleSheetVersion = 26
+        styleSheetVersion = 37

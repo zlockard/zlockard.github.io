@@ -1,5 +1,5 @@
 +++
-title = 'Upcoming Movie Nights 2026'
+title = 'Upcoming Movie Nights'
 date = 2024-05-14T23:19:05-07:00
 draft = true
 weight = 1

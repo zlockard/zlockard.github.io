@@ -4,13 +4,18 @@
   {{- .Scratch.Add "movie-feature-count" 1 -}}
   {{- $number = .Scratch.Get "movie-feature-count" -}}
 {{- end -}}
+{{- $inner := .Inner -}}
+{{- with .Scratch.Get "shelf-summary" -}}
+  {{- $feature := merge . (dict "trailer" ($.Scratch.Get "shelf-trailer") "ordinal" $.Ordinal) -}}
+  {{- $.Page.Store.SetInMap "shelf-features" (string $.Ordinal) $feature -}}
+{{- end -}}
 {{- if gt $number 1 }}
 <div class="feature-intermission"><span>And then...</span></div>
 {{- end }}
 <div class="movie-feature">
 <table class="movie-night">
 <tr>
-{{.Inner}}
+{{ $inner }}
 </tr>
 </table>
 </div>

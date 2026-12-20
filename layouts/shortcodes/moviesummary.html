@@ -1,18 +1,13 @@
 <!-- movie summary -->
+{{- $movie := dict "title" (.Get "title") "year" (.Get "year") "poster" (.Get "poster") "length" (.Get "length") "director" (.Get "director") "rating" (.Get "rating") "summary" .Inner -}}
+{{- with .Parent -}}
+  {{- if eq .Name "movie" -}}
+    {{- .Scratch.Set "shelf-summary" $movie -}}
+  {{- end -}}
+{{- end }}
 <td valign="top" class="movie-object">
 <div class="movie-heading">
-<div class="movie-poster" aria-hidden="true">
-{{- with .Get "poster" }}
-<img src="{{ . | relURL }}" alt="" width="160" height="240" loading="lazy" decoding="async">
-{{- else }}
-<div class="movie-poster-mockup">
-  <span class="movie-poster-brand">Backyard cinema</span>
-  <svg viewBox="0 0 40 40" aria-hidden="true"><path d="m20 2 4 11 11-5-5 11 10 4-12 3 3 12-11-7-9 8 1-13L0 22l12-5L8 5l10 8z"/></svg>
-  <span class="movie-poster-title">{{ .Get "title" }}</span>
-  <span class="movie-poster-year">{{ .Get "year" }}</span>
-</div>
-{{- end }}
-</div>
+{{ partial "movie_poster.html" $movie }}
 <div class="movie-information">
 <div class="movie-name">{{ .Get "title" }}</div>
 <div class="movie-attrib">

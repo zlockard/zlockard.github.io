@@ -36,20 +36,6 @@
     margin-inline-end: 8px;
 }
 
-button#theme-toggle {
-    font-size: 26px;
-    margin: auto 4px;
-}
-
-body.dark #moon {
-    vertical-align: middle;
-    display: none;
-}
-
-body:not(.dark) #sun {
-    display: none;
-}
-
 #menu {
     list-style: none;
     word-break: keep-all;
@@ -76,6 +62,7 @@ body:not(.dark) #sun {
 }
 
 .header-controls {
+    --header-control-height: 44px;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -85,7 +72,73 @@ body:not(.dark) #sun {
 }
 
 .header-controls #theme-toggle {
-    min-width: 40px;
-    min-height: 40px;
+    display: grid;
+    place-items: center;
+    min-width: 60px;
+    height: var(--header-control-height);
+    padding: 5px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: var(--entry);
+    cursor: pointer;
+}
+
+.header-controls #theme-toggle:hover {
+    border-color: var(--primary);
+}
+
+.header-controls #theme-toggle:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: -3px;
+}
+
+.theme-switch-track {
+    display: grid;
+    align-items: center;
+    width: 46px;
+    height: 28px;
+    padding: 2px;
+    border: 1px solid var(--secondary);
+    border-radius: 14px;
+    background: var(--code-bg);
+}
+
+.theme-switch-knob {
+    display: grid;
+    place-items: center;
+    justify-self: start;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--vhs-accent);
+    color: var(--theme);
+}
+
+body.dark .theme-switch-knob {
+    justify-self: end;
+}
+
+body.dark #theme-toggle #sun,
+body:not(.dark) #theme-toggle #moon {
+    display: none;
+}
+
+.header-controls #menu {
     margin: 0;
+    line-height: 1.5;
+}
+
+.header-controls #menu a {
+    padding: 6px 8px;
+}
+
+@media (max-width: 480px) {
+    .header-controls:has(#menu) {
+        flex-wrap: wrap;
+    }
+
+    .header-controls:has(#menu) .season-navigation {
+        flex-basis: 100%;
+        justify-content: flex-start;
+    }
 }

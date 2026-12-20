@@ -1,0 +1,12 @@
+<div class="movie-poster" aria-hidden="true">
+  {{- with .poster }}
+  <img src="{{ . | relURL }}" alt="" width="160" height="240" loading="lazy" decoding="async">
+  {{- else }}
+  <div class="movie-poster-mockup">
+    <span class="movie-poster-brand">Backyard cinema</span>
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="m20 2 4 11 11-5-5 11 10 4-12 3 3 12-11-7-9 8 1-13L0 22l12-5L8 5l10 8z"/></svg>
+    <span class="movie-poster-title">{{ .title }}</span>
+    <span class="movie-poster-year">{{ .year }}</span>
+  </div>
+  {{- end }}
+</div>
